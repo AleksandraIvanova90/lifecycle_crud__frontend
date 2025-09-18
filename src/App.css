@@ -1,0 +1,118 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction:column;
+}
+
+.header {
+  display: flex;
+  width: 500px;
+  height: 100px;
+}
+
+.updateData {
+  margin-top: 19px;
+  margin-left: 20px;
+  width: 30px;
+  height: 30px;
+  background-image: url('assets/gui_refresh_icon_157047.svg');
+  background-size: 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.note {
+  width: 45%;
+  height: 250px;
+  margin: 10px
+}
+
+.note__text {
+  height: 180px;
+  width: auto;
+  border: 1px solid black;
+  margin: 5px;
+  padding: 15px;
+  position: relative;
+}
+.note__close {
+  position: absolute;
+      top: -15px;
+      right: -15px;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background-color: white; /* Или любой другой цвет фона для круга */
+      border: 1px solid black;
+      color: red;
+      text-align: center;
+      line-height: 23px; /* Центрирование крестика по вертикали */
+      cursor: pointer;
+      font-size: 20px;
+      font-weight: 700;
+}
+
+form {
+  display: flex;
+}
+
+.form__content {
+  display: block;
+  width: 360px;
+  position: relative;
+}
+
+.form__label {
+  text-align: left;
+}
+
+.input-field {
+  width: 280px;
+  height: 100px;
+  padding-right: 30px;
+}
+
+
+.input-btn {
+  position: absolute;
+  border-radius: 40%;
+  opacity: 0.5;
+  bottom: 10%;
+  left: 290px;
+  width: 30px;
+  height: 30px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.input-btn::after {
+  content: '\27A4';
+  font-size: 20px;
+  right: 7px;
+  bottom: 7px;
+  line-height: 100%;
+  transform: translateX(1px);
+  position: absolute;
+}
+
+.input-btn:hover {
+  opacity: 1;
+}
+
+.content {
+  width: 100%;
+  display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+  margin-top: 15px;
+  margin-bottom: 20px;
+  
+}
+ 
